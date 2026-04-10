@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alternativa Mais - Atendimento Corporativo | Conectividade Corporativa Macaé</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-orange: #FF6B00;
+            --dark-orange: #E65A00;
+            --corporate-dark: #2D3436;
+            --bg-light: #FFFFFF;
+            --text-gray: #636E72;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+ body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            background-color: #2F1912; /* Cor de fundo de segurança */
+            background-image: url('fundo-b2b.png'); /* Caminho da sua imagem */
+            background-size: cover;
+            background-position: center top;
+            background-repeat: no-repeat;
+            background-attachment: fixed; /* Mantém o fundo fixo */
+            min-height: 100vh;
+        }
+
+
+        header {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo { font-weight: 800; font-size: 1.5rem; color: var(--primary-orange); }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 60px 5%;
+            align-items: center;
+            background: linear-gradient(135deg, #fff 60%, #f9f9f9 100%);
+        }
+
+        .hero-text { flex: 1; min-width: 300px; padding-right: 40px; }
+        
+        .hero-text h1 {
+            font-size: 2.8rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: var(--corporate-dark);
+        }
+
+        .hero-text span { color: var(--primary-orange); }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--text-gray);
+            margin-bottom: 30px;
+        }
+
+        /* Formulário */
+        .form-container {
+            flex: 0 1 450px;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-top: 5px solid var(--primary-orange);
+        }
+
+        .form-container h3 { margin-bottom: 20px; font-size: 1.4rem; }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #dfe6e9;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: var(--primary-orange);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover { background-color: var(--dark-orange); }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 80px 5%;
+            background-color: var(--corporate-dark);
+            color: white;
+        }
+
+        .feature-card h4 { color: var(--primary-orange); margin-bottom: 10px; font-size: 1.2rem; }
+        .feature-card p { font-size: 0.95rem; color: #b2bec3; }
+
+        @media (max-width: 768px) {
+            .hero-text { padding-right: 0; text-align: center; margin-bottom: 40px; }
+            .hero-text h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ALTERNATIVA<span>MAIS - Atendimento Corporativo</span></div>
+        <div style="font-weight: 600; font-size: 0.9rem;">B2B CORPORATIVO</div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>O Menor SLA de Macaé para sua <span>Empresa não parar.</span></h1>
+            <p>Conectividade de alta disponibilidade com equipe técnica local e dedicada. Sua operação merece a segurança com presença física real.</p>
+            <ul style="list-style: none; color: var(--text-gray);">
+                <li>✅ Assistência técnica ágil, com monitoramento ativo *on-site*.</li>
+                <li>✅ SLA de 4, 6, 8 ou 12 horas, você decide.</li>
+                <li>✅ Link Dedicado ou conexão simples com monitoramento 24/7.</li>
+                <li>✅ Instalação de RB ou roteador, de acordo com a necessidade do seu negócio.</li>
+                <li>✅ Banda Simétrica (full Duplex) Envie e receba dados com a mesma velocidade!</li>
+                <li>✅ Disponibilidade de IP fixo, blco IP /30, o que o seu negócio precisar.</li>
+                <li>✅ Rede estruturada e composta ou apenas um ponto de conexão sem fio, tudo em fibra óptica!</li>
+            </ul>
+        </div>
+
+        <div class="form-container">
+            <h3>Fale com um Especialista</h3>
+            <form action="https://formspree.io/f/mnjokewa" method="POST">
+                <input type="text" name="empresa" placeholder="Nome da Empresa" required>
+                <input type="text" name="endereço" placeholder="Endereço pra instalação com CEP e número" required>
+                <input type="text" name="CNPJ" placeholder="CNPJ" required>
+                <input type="email" name="email" placeholder="E-mail Corporativo" required>
+                <input type="tel" name="whatsapp" placeholder="WhatsApp (DDD)" required>
+                <select name="setor">
+                    <option value="">O quê você precisa?</option>
+                    <option value="simples">Conexão com roteador simples</option>
+                    <option value="Link">Link dedicado</option>
+                    <option value="Link/30">Link dedicado com bloco IP /30</option>
+                    <option value="estruturada">Rede estruturada com mais de 2 pontos</option>
+                    <option value="estruturadaIP">Rede estruturada com mais de 2 pontos e Bloco IP</option>
+                    <option value="personalizada">Preciso personalizar</option>
+                </select>
+                <button type="submit">SOLICITAR CONSULTORIA</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <h4>SLA Prioritário</h4>
+            <p>No seu negócio, tempo é dinheiro. Nossa equipe garante o menor tempo de reparo da região para manter seu fluxo de trabalho.</p>
+        </div>
+        <div class="feature-card">
+            <h4>Presença Física</h4>
+            <p>Chega de call centers distantes. Nossa sede é em Macaé, com técnicos prontos para atendimento presencial imediato.</p>
+        </div>
+        <div class="feature-card">
+            <h4>Continuidade de Negócio</h4>
+            <p>Soluções escaláveis que acompanham o crescimento da sua empresa, garantindo produtividade sem gargalos.</p>
+        </div>
+    </section>
+
+</body>
+</html>
